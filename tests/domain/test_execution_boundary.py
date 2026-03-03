@@ -18,6 +18,11 @@ def test_deny_live_intent() -> None:
         enforce_paper_only(ExecutionIntent.LIVE)
 
     assert exc.value.error_code == "PAPER_ONLY_V1"
+    assert exc.value.metadata == {
+        "intent": "ExecutionIntent.LIVE",
+        "normalized_intent": "live",
+        "enforced_by": "execution_boundary",
+    }
 
 
 def test_deny_unknown_intent_fail_closed() -> None:
@@ -25,3 +30,8 @@ def test_deny_unknown_intent_fail_closed() -> None:
         enforce_paper_only("AMBIGUOUS")
 
     assert exc.value.error_code == "PAPER_ONLY_V1"
+    assert exc.value.metadata == {
+        "intent": "AMBIGUOUS",
+        "normalized_intent": "unknown",
+        "enforced_by": "execution_boundary",
+    }
