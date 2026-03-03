@@ -3,12 +3,12 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: in_progress
-last_updated: "2026-03-03T08:48:53.108Z"
+last_updated: "2026-03-03T08:54:51.553Z"
 progress:
   total_phases: 1
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 3
-  completed_plans: 2
+  completed_plans: 3
 ---
 
 # Project State
@@ -23,16 +23,16 @@ See: .planning/PROJECT.md (updated 2026-03-03)
 ## Current Position
 
 Phase: 1 of 8 (Platform Boundary and Market Scope)
-Plan: 2 of 3 in current phase
-Status: In progress
-Last activity: 2026-03-03 — Completed 01-02 v1 market scope policy execution
+Plan: 3 of 3 in current phase
+Status: Phase 1 complete
+Last activity: 2026-03-03 — Completed 01-03 market data boundary parity execution
 
-Progress: [███████░░░] 67%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
+- Total plans completed: 3
 - Average duration: 2 min
 - Total execution time: 0.1 hours
 
@@ -40,15 +40,16 @@ Progress: [███████░░░] 67%
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 01-platform-boundary-and-market-scope | 2 | 4min | 2min |
+| 01-platform-boundary-and-market-scope | 3 | 6min | 2min |
 
 **Recent Trend:**
-- Last 5 plans: 3min, 1min
-- Trend: Improving
+- Last 5 plans: 3min, 1min, 2min
+- Trend: Stable
 
 *Updated after each plan completion*
 | Phase 01-platform-boundary-and-market-scope P01 | 3min | 3 tasks | 6 files |
 | Phase 01-platform-boundary-and-market-scope P02 | 1 min | 2 tasks | 4 files |
+| Phase 01-platform-boundary-and-market-scope P03 | 2 min | 3 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -65,6 +66,9 @@ Recent decisions affecting current work:
 - [Phase 01-platform-boundary-and-market-scope]: Boundary deny auditing uses canonical payload hashing with UTC timestamps for forensic reliability.
 - [Phase 01-platform-boundary-and-market-scope]: Kept v1 market scope as strict allowlists (NSE/BSE + EQ/ETF) in a transport-agnostic contract module.
 - [Phase 01-platform-boundary-and-market-scope]: Validation returns canonical exchange:symbol identity for in-scope instruments and raises ScopeValidationError with INSTRUMENT_OUT_OF_SCOPE_V1 for denied segments.
+- [Phase 01-platform-boundary-and-market-scope]: Mapped upstream 429 to UPSTREAM_RATE_LIMITED and other upstream failures to UPSTREAM_UNAVAILABLE for deterministic handling.
+- [Phase 01-platform-boundary-and-market-scope]: Router envelopes market payloads with source_type, upstream_timestamp, and received_at while preserving payload body.
+- [Phase 01-platform-boundary-and-market-scope]: Parity-impacting boundary behavior is versioned in parity_matrix.md and governed via changelog SemVer policy.
 
 ### Pending Todos
 
@@ -76,6 +80,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-03 08:49 UTC
-Stopped at: Completed 01-platform-boundary-and-market-scope-02-PLAN.md
-Resume file: .planning/phases/01-platform-boundary-and-market-scope/01-03-PLAN.md
+Last session: 2026-03-03 08:54 UTC
+Stopped at: Completed 01-platform-boundary-and-market-scope-03-PLAN.md
+Resume file: .planning/ROADMAP.md

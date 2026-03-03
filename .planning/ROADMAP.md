@@ -12,7 +12,7 @@ This roadmap delivers a Kite-compatible paper trading platform and autonomous sw
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Platform Boundary and Market Scope** - Establish paper-only broker abstraction and Indian cash-equity scope with pass-through market data boundary.
+- [x] **Phase 1: Platform Boundary and Market Scope** - Establish paper-only broker abstraction and Indian cash-equity scope with pass-through market data boundary.
 - [ ] **Phase 2: Kite-Compatible API Parity** - Deliver auth, REST, websocket, and failure-semantics parity for targeted v1 endpoint surface.
 - [ ] **Phase 3: Execution Simulation Core** - Provide realistic paper order lifecycle, fill behavior, and deterministic ledger updates.
 - [ ] **Phase 4: GTT Order Lifecycle** - Deliver Kite-compatible paper GTT creation, triggering, and auditability.
@@ -116,7 +116,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Platform Boundary and Market Scope | 2/3 | In Progress | - |
+| 1. Platform Boundary and Market Scope | 3/3 | Complete | 2026-03-03 |
 | 2. Kite-Compatible API Parity | 0/TBD | Not started | - |
 | 3. Execution Simulation Core | 0/TBD | Not started | - |
 | 4. GTT Order Lifecycle | 0/TBD | Not started | - |

@@ -14,7 +14,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **PARI-03**: User receives API responses with high parity error schema and status-code behavior for common and edge failure modes.
 - [ ] **PARI-04**: User can consume websocket market/order update streams with high parity subscription and payload semantics.
 - [ ] **PARI-05**: User can use the targeted v1 Kite-compatible endpoint set without endpoint gaps in documented scope.
-- [ ] **PARI-06**: User can receive live market data, ticks, and quote inputs as pass-through from Zerodha Kite APIs, with no synthetic price generation in v1.
+- [x] **PARI-06**: User can receive live market data, ticks, and quote inputs as pass-through from Zerodha Kite APIs, with no synthetic price generation in v1.
 
 ### Execution Simulation
 
@@ -105,7 +105,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | PARI-03 | Phase 2 | Pending |
 | PARI-04 | Phase 2 | Pending |
 | PARI-05 | Phase 2 | Pending |
-| PARI-06 | Phase 1 | Pending |
+| PARI-06 | Phase 1 | Complete |
 | EXEC-01 | Phase 3 | Pending |
 | EXEC-02 | Phase 3 | Pending |
 | EXEC-03 | Phase 3 | Pending |
