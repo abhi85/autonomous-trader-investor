@@ -60,7 +60,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Platform Scope
 
-- [ ] **PLAT-01**: User can operate in paper-only execution mode while the system maintains explicit broker adapter boundaries for future live routing.
+- [x] **PLAT-01**: User can operate in paper-only execution mode while the system maintains explicit broker adapter boundaries for future live routing.
 - [ ] **PLAT-02**: User can use the system for Indian cash equities only in v1.
 
 ## v2 Requirements
@@ -130,7 +130,7 @@ Which phases cover which requirements. Updated during roadmap creation.
 | GTT-01 | Phase 4 | Pending |
 | GTT-02 | Phase 4 | Pending |
 | GTT-03 | Phase 4 | Pending |
-| PLAT-01 | Phase 1 | Pending |
+| PLAT-01 | Phase 1 | Complete |
 | PLAT-02 | Phase 1 | Pending |
 
 **Coverage:**
